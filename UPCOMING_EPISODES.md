@@ -49,7 +49,6 @@ have no DOI. The papers belong to their authors and publishers: follow the DOI l
 - Rietz, T. A. (1988). The equity risk premium: A solution. *Journal of Monetary Economics*, *22*(1), 117–131. https://doi.org/10.1016/0304-3932(88)90172-9
 - Epstein, L. G., & Zin, S. E. (1989). Substitution, risk aversion, and the temporal behavior of consumption and asset returns: A theoretical framework. *Econometrica*, *57*(4), 937–969. https://doi.org/10.2307/1913778
 - Weil, P. (1989). The equity premium puzzle and the risk-free rate puzzle. *Journal of Monetary Economics*, *24*(3), 401–421. https://doi.org/10.1016/0304-3932(89)90028-7
-- Hansen, L. P., & Jagannathan, R. (1991). Implications of security market data for models of dynamic economies. *Journal of Political Economy*, *99*(2), 225–262. https://doi.org/10.1086/261749
 - Mankiw, N. G., & Zeldes, S. P. (1991). The consumption of stockholders and nonstockholders. *Journal of Financial Economics*, *29*(1), 97–112. https://doi.org/10.1016/0304-405x(91)90015-c
 - Benartzi, S., & Thaler, R. H. (1995). Myopic loss aversion and the equity premium puzzle. *The Quarterly Journal of Economics*, *110*(1), 73–92. https://doi.org/10.2307/2118511
 - Brown, S. J., Goetzmann, W. N., & Ross, S. A. (1995). Survival. *The Journal of Finance*, *50*(3), 853–873. https://doi.org/10.1111/j.1540-6261.1995.tb04039.x
