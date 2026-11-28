@@ -7,13 +7,53 @@ to the paper. Start with a learning path, browse by topic, or scan the full list
 
 New to a topic? Start with a path. Each one is a short playlist in the order that builds understanding.
 
-**The equity premium puzzle and heterogeneous consumers**
+**The equity premium puzzle and its answers**
+
+Why have stocks beaten safe debt by about six percent a year, far more than standard theory can explain? The path
+starts with the puzzle, shows why it is hard, then takes each family of answers in turn. Stops marked *upcoming* are
+planned episodes; their papers are in [Upcoming episodes](UPCOMING_EPISODES.md).
+
+*The puzzle*
 
 1. [Mehra and Prescott (1985)](episodes/1985/mehra-prescott-1985-equity-premium-puzzle/): the puzzle itself. A standard model can't explain why stocks beat
    safe debt by six percent a year.
-2. [Mankiw (1986)](episodes/1986/mankiw-1986-equity-premium/): who bears a recession matters for asset prices.
-3. [Constantinides and Duffie (1996)](episodes/1996/constantinides-duffie-1996-heterogeneous-consumers/): the same
+2. Weil (1989), *upcoming*: the twin puzzle. Raise risk aversion enough to fit the premium and the model predicts a
+   risk-free rate far above the one we see.
+3. Hansen and Jagannathan (1991), *upcoming*: how volatile any model's pricing kernel must be to match the data. The
+   puzzle is a test every model has to pass.
+
+*Answer 1: change preferences*
+
+4. Epstein and Zin (1989), *upcoming*: separate how much people dislike risk from how willing they are to shift
+   consumption over time, which escapes the risk-free rate puzzle.
+5. Campbell and Cochrane (1999), *upcoming*: habit formation. People fear falling below the living standard they are
+   used to, so they become more risk averse in recessions.
+
+*Answer 2: look at who bears the risk*
+
+6. [Mankiw (1986)](episodes/1986/mankiw-1986-equity-premium/): who bears a recession matters for asset prices.
+7. Mankiw and Zeldes (1991), *upcoming*: only stockholders price stocks, and their consumption is far riskier than
+   the average household's.
+8. [Constantinides and Duffie (1996)](episodes/1996/constantinides-duffie-1996-heterogeneous-consumers/): the same
    idea in a full dynamic model, where consumption inequality enters the pricing kernel.
+
+*Answer 3: find more risk in consumption*
+
+9. Barro (2006), *upcoming*: rare economic disasters, following Rietz (1988). A small chance of a collapse in
+   output is enough to justify a large premium.
+10. Bansal and Yaron (2004), *upcoming*: long-run risk. Small but persistent shifts in expected growth make stocks
+    much riskier than they look quarter to quarter.
+
+*Answer 4: question the investor, or the data*
+
+11. Benartzi and Thaler (1995), *upcoming*: myopic loss aversion. Investors who feel losses more than gains and check
+    their portfolios often demand a large premium.
+12. Brown, Goetzmann and Ross (1995), *upcoming*: survival. The US is the market that survived, so its history may
+    overstate the premium investors could expect.
+
+Going further: Rietz (1988), the original disaster model; Heaton and Lucas (1996), on how much incomplete markets
+can explain; Fama and French (2002), on the gap between the realized and the expected premium; and two stocktakes,
+Kocherlakota (1996) and Mehra and Prescott (2003).
 
 **Corporate bonds**
 
