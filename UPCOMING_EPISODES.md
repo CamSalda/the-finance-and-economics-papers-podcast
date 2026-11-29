@@ -55,7 +55,6 @@ have no DOI. The papers belong to their authors and publishers: follow the DOI l
 - Heaton, J., & Lucas, D. J. (1996). Evaluating the effects of incomplete markets on risk sharing and asset pricing. *Journal of Political Economy*, *104*(3), 443–487. https://doi.org/10.1086/262030
 - Constantinides, G. M., & Duffie, D. (1996). Asset pricing with heterogeneous consumers. *Journal of Political Economy*, *104*(2), 219–240. https://doi.org/10.1086/262023 **[Released](episodes/constantinides-duffie-1996-heterogeneous-consumers/)**
 - Kocherlakota, N. R. (1996). The equity premium: It's still a puzzle. *Journal of Economic Literature*, *34*(1), 42–71.
-- Campbell, J. Y., & Cochrane, J. H. (1999). By force of habit: A consumption-based explanation of aggregate stock market behavior. *Journal of Political Economy*, *107*(2), 205–251. https://doi.org/10.1086/250059
 - Fama, E. F., & French, K. R. (2002). The equity premium. *The Journal of Finance*, *57*(2), 637–659. https://doi.org/10.1111/1540-6261.00437
 - Mehra, R., & Prescott, E. C. (2003). The equity premium in retrospect. In G. M. Constantinides, M. Harris, & R. M. Stulz (Eds.), *Handbook of the economics of finance* (Vol. 1B, pp. 889–938). Elsevier. https://doi.org/10.1016/S1574-0102(03)01023-9
 - Bansal, R., & Yaron, A. (2004). Risks for the long run: A potential resolution of asset pricing puzzles. *The Journal of Finance*, *59*(4), 1481–1509. https://doi.org/10.1111/j.1540-6261.2004.00670.x
