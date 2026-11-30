@@ -65,8 +65,7 @@ Kocherlakota (1996) and Mehra and Prescott (2003).
 **Natural disasters, climate risk and mortgage lending**
 
 How do banks and mortgage lenders react when the weather turns against the collateral? The path starts with lenders'
-beliefs, then moves to actual floods and disasters. Stops marked *upcoming* are planned episodes; their papers are in
-[Upcoming episodes](UPCOMING_EPISODES.md).
+beliefs, then moves to actual floods and disasters.
 
 1. [Duan and Li (2024)](episodes/2024/duan-li-2024-climate-beliefs-mortgage-lending/): unusually warm weather raises
    belief in climate change, and loan officers approve fewer mortgages, citing the collateral.
@@ -75,8 +74,9 @@ beliefs, then moves to actual floods and disasters. Stops marked *upcoming* are 
 3. [Garbarino and Guin (2021)](episodes/2021/garbarino-guin-2021-flood-collateral-lending/): after the 2013-14 English
    floods, house prices fell about four percent but lenders' valuations for refinancing did not, and neither rates nor
    loan amounts adjusted.
-4. Cortés and Strahan (2017), *upcoming*: after a disaster, banks with branches elsewhere move capital into the hit
-   area and cut lending in the places they left.
+4. [Cortés and Strahan (2017)](episodes/2017/cortes-strahan-2017-disasters-bank-capital-flows/): after a disaster, small
+   banks lend more in the hit counties and cut about fifty cents per dollar in the counties they lend to without a
+   branch, selling more conforming loans and paying more for deposits to fill the gap.
 
 Coming next: [Upcoming episodes](UPCOMING_EPISODES.md) lists more than a hundred landmark papers in finance and
 economics that we plan to cover, in APA format. Pick one and contribute it!
@@ -154,6 +154,7 @@ A paper can appear under more than one topic.
 | Duan and Li (2024) | [Hot weather, cold feet](episodes/2024/duan-li-2024-climate-beliefs-mortgage-lending/) | 29 min |
 | Blickle, Perry and Santos (2024) | [Off the map](episodes/2024/blickle-perry-santos-2024-unmapped-flood-risk/) | 24 min |
 | Garbarino and Guin (2021) | [The appraiser stayed dry](episodes/2021/garbarino-guin-2021-flood-collateral-lending/) | 23 min |
+| Cortés and Strahan (2017) | [Fifty cents on the dollar](episodes/2017/cortes-strahan-2017-disasters-bank-capital-flows/) | 23 min |
 
 ### Banking
 
@@ -162,12 +163,14 @@ A paper can appear under more than one topic.
 | Duan and Li (2024) | [Hot weather, cold feet](episodes/2024/duan-li-2024-climate-beliefs-mortgage-lending/) | 29 min |
 | Blickle, Perry and Santos (2024) | [Off the map](episodes/2024/blickle-perry-santos-2024-unmapped-flood-risk/) | 24 min |
 | Garbarino and Guin (2021) | [The appraiser stayed dry](episodes/2021/garbarino-guin-2021-flood-collateral-lending/) | 23 min |
+| Cortés and Strahan (2017) | [Fifty cents on the dollar](episodes/2017/cortes-strahan-2017-disasters-bank-capital-flows/) | 23 min |
 
 ### Securitization
 
 | Paper | Episode | Length |
 |-------|---------|--------|
 | Blickle, Perry and Santos (2024) | [Off the map](episodes/2024/blickle-perry-santos-2024-unmapped-flood-risk/) | 24 min |
+| Cortés and Strahan (2017) | [Fifty cents on the dollar](episodes/2017/cortes-strahan-2017-disasters-bank-capital-flows/) | 23 min |
 
 ### Behavioral finance
 
@@ -188,6 +191,7 @@ A paper can appear under more than one topic.
 | 2013 | Asness, Moskowitz and Pedersen, *Value and momentum everywhere* | The Journal of Finance | 23 min | [MP3](episodes/2013/asness-moskowitz-pedersen-2013-value-momentum-everywhere/Asness-Moskowitz-Pedersen_2013_Value-and-momentum-everywhere.mp3) | [Script](episodes/2013/asness-moskowitz-pedersen-2013-value-momentum-everywhere/script.md) | [DOI](https://doi.org/10.1111/jofi.12021) |
 | 2017 | Cochrane, *Macro-finance* | Review of Finance | 27 min | [MP3](episodes/2017/cochrane-2017-macro-finance/Cochrane_2017_Macro-finance.mp3) | [Script](episodes/2017/cochrane-2017-macro-finance/script.md) | [DOI](https://doi.org/10.1093/rof/rfx010) |
 | 2017 | Liebscher and Mählmann, *Are professional investment managers skilled? Evidence from syndicated loan portfolios* | Management Science | 20 min | [MP3](episodes/2017/liebscher-mahlmann-2017-clo-manager-skill/Liebscher-Mählmann_2017_Are-professional-investment-managers-skilled-Evidence-from-syndicated-loan-portfolios.mp3) | [Script](episodes/2017/liebscher-mahlmann-2017-clo-manager-skill/script.md) | [DOI](https://doi.org/10.1287/mnsc.2015.2412) |
+| 2017 | Cortés and Strahan, *Tracing out capital flows: How financially integrated banks respond to natural disasters* | Journal of Financial Economics | 23 min | [MP3](episodes/2017/cortes-strahan-2017-disasters-bank-capital-flows/Cortés-Strahan_2017_Tracing-out-capital-flows-How-financially-integrated-banks-respond-to-natural-disasters.mp3) | [Script](episodes/2017/cortes-strahan-2017-disasters-bank-capital-flows/script.md) | [DOI](https://doi.org/10.1016/j.jfineco.2017.04.011) |
 | 2021 | Garbarino and Guin, *High water, no marks? Biased lending after extreme weather* | Journal of Financial Stability | 23 min | [MP3](episodes/2021/garbarino-guin-2021-flood-collateral-lending/Garbarino-Guin_2021_High-water-no-marks-Biased-lending-after-extreme-weather.mp3) | [Script](episodes/2021/garbarino-guin-2021-flood-collateral-lending/script.md) | [DOI](https://doi.org/10.1016/j.jfs.2021.100874) |
 | 2023 | Kelly, Palhares and Pruitt, *Modeling corporate bond returns* | The Journal of Finance | 25 min | [MP3](episodes/2023/kelly-palhares-pruitt-2023-corporate-bond-returns/Kelly-Palhares-Pruitt_2023_Modeling-corporate-bond-returns.mp3) | [Script](episodes/2023/kelly-palhares-pruitt-2023-corporate-bond-returns/script.md) | [DOI](https://doi.org/10.1111/jofi.13233) |
 | 2024 | Duan and Li, *Climate change concerns and mortgage lending* | Journal of Empirical Finance | 29 min | [MP3](episodes/2024/duan-li-2024-climate-beliefs-mortgage-lending/Duan-Li_2024_Climate-change-concerns-and-mortgage-lending.mp3) | [Script](episodes/2024/duan-li-2024-climate-beliefs-mortgage-lending/script.md) | [DOI](https://doi.org/10.1016/j.jempfin.2023.101445) |
