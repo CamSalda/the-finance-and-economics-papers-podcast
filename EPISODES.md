@@ -62,6 +62,21 @@ Kocherlakota (1996) and Mehra and Prescott (2003).
 2. [Kelly, Palhares and Pruitt (2023)](episodes/2023/kelly-palhares-pruitt-2023-corporate-bond-returns/): a factor model for
    bond returns, and the reward for bearing credit risk.
 
+**Natural disasters, climate risk and mortgage lending**
+
+How do banks and mortgage lenders react when the weather turns against the collateral? The path starts with lenders'
+beliefs, then moves to actual floods and disasters. Stops marked *upcoming* are planned episodes; their papers are in
+[Upcoming episodes](UPCOMING_EPISODES.md).
+
+1. [Duan and Li (2024)](episodes/2024/duan-li-2024-climate-beliefs-mortgage-lending/): unusually warm weather raises
+   belief in climate change, and loan officers approve fewer mortgages, citing the collateral.
+2. Blickle, Perry and Santos (2024), *upcoming*: do lenders price or ration flood risk in the properties they
+   finance?
+3. Garbarino and Guin (2021), *upcoming*: after a flood, do lenders mark down the collateral, or carry on as if
+   nothing happened?
+4. Cortés and Strahan (2017), *upcoming*: after a disaster, banks with branches elsewhere move capital into the hit
+   area and cut lending in the places they left.
+
 Coming next: [Upcoming episodes](UPCOMING_EPISODES.md) lists more than a hundred landmark papers in finance and
 economics that we plan to cover, in APA format. Pick one and contribute it!
 
@@ -123,6 +138,30 @@ A paper can appear under more than one topic.
 | Kelly, Palhares and Pruitt (2023) | [Bonds have betas too](episodes/2023/kelly-palhares-pruitt-2023-corporate-bond-returns/) | 25 min |
 | Asness, Moskowitz and Pedersen (2013) | [Everywhere means everywhere](episodes/2013/asness-moskowitz-pedersen-2013-value-momentum-everywhere/) | 23 min |
 
+### Climate finance
+
+| Paper | Episode | Length |
+|-------|---------|--------|
+| Duan and Li (2024) | [Hot weather, cold feet](episodes/2024/duan-li-2024-climate-beliefs-mortgage-lending/) | 29 min |
+
+### Household finance and mortgages
+
+| Paper | Episode | Length |
+|-------|---------|--------|
+| Duan and Li (2024) | [Hot weather, cold feet](episodes/2024/duan-li-2024-climate-beliefs-mortgage-lending/) | 29 min |
+
+### Banking
+
+| Paper | Episode | Length |
+|-------|---------|--------|
+| Duan and Li (2024) | [Hot weather, cold feet](episodes/2024/duan-li-2024-climate-beliefs-mortgage-lending/) | 29 min |
+
+### Behavioral finance
+
+| Paper | Episode | Length |
+|-------|---------|--------|
+| Duan and Li (2024) | [Hot weather, cold feet](episodes/2024/duan-li-2024-climate-beliefs-mortgage-lending/) | 29 min |
+
 ## All episodes
 
 | Year | Paper | Journal | Length | Listen | Script | Read the paper |
@@ -137,5 +176,6 @@ A paper can appear under more than one topic.
 | 2017 | Cochrane, *Macro-finance* | Review of Finance | 27 min | [MP3](episodes/2017/cochrane-2017-macro-finance/Cochrane_2017_Macro-finance.mp3) | [Script](episodes/2017/cochrane-2017-macro-finance/script.md) | [DOI](https://doi.org/10.1093/rof/rfx010) |
 | 2017 | Liebscher and Mählmann, *Are professional investment managers skilled? Evidence from syndicated loan portfolios* | Management Science | 20 min | [MP3](episodes/2017/liebscher-mahlmann-2017-clo-manager-skill/Liebscher-Mählmann_2017_Are-professional-investment-managers-skilled-Evidence-from-syndicated-loan-portfolios.mp3) | [Script](episodes/2017/liebscher-mahlmann-2017-clo-manager-skill/script.md) | [DOI](https://doi.org/10.1287/mnsc.2015.2412) |
 | 2023 | Kelly, Palhares and Pruitt, *Modeling corporate bond returns* | The Journal of Finance | 25 min | [MP3](episodes/2023/kelly-palhares-pruitt-2023-corporate-bond-returns/Kelly-Palhares-Pruitt_2023_Modeling-corporate-bond-returns.mp3) | [Script](episodes/2023/kelly-palhares-pruitt-2023-corporate-bond-returns/script.md) | [DOI](https://doi.org/10.1111/jofi.13233) |
+| 2024 | Duan and Li, *Climate change concerns and mortgage lending* | Journal of Empirical Finance | 29 min | [MP3](episodes/2024/duan-li-2024-climate-beliefs-mortgage-lending/Duan-Li_2024_Climate-change-concerns-and-mortgage-lending.mp3) | [Script](episodes/2024/duan-li-2024-climate-beliefs-mortgage-lending/script.md) | [DOI](https://doi.org/10.1016/j.jempfin.2023.101445) |
 
 To listen, open an MP3 link and use the download button.
