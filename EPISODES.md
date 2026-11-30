@@ -70,8 +70,8 @@ beliefs, then moves to actual floods and disasters. Stops marked *upcoming* are 
 
 1. [Duan and Li (2024)](episodes/2024/duan-li-2024-climate-beliefs-mortgage-lending/): unusually warm weather raises
    belief in climate change, and loan officers approve fewer mortgages, citing the collateral.
-2. Blickle, Perry and Santos (2024), *upcoming*: do lenders price or ration flood risk in the properties they
-   finance?
+2. [Blickle, Perry and Santos (2024)](episodes/2024/blickle-perry-santos-2024-unmapped-flood-risk/): homes with flood
+   risk that FEMA's maps miss get slightly fewer loans and lower appraisals, and their mortgages are sold on more often.
 3. Garbarino and Guin (2021), *upcoming*: after a flood, do lenders mark down the collateral, or carry on as if
    nothing happened?
 4. Cortés and Strahan (2017), *upcoming*: after a disaster, banks with branches elsewhere move capital into the hit
@@ -143,18 +143,27 @@ A paper can appear under more than one topic.
 | Paper | Episode | Length |
 |-------|---------|--------|
 | Duan and Li (2024) | [Hot weather, cold feet](episodes/2024/duan-li-2024-climate-beliefs-mortgage-lending/) | 29 min |
+| Blickle, Perry and Santos (2024) | [Off the map](episodes/2024/blickle-perry-santos-2024-unmapped-flood-risk/) | 24 min |
 
 ### Household finance and mortgages
 
 | Paper | Episode | Length |
 |-------|---------|--------|
 | Duan and Li (2024) | [Hot weather, cold feet](episodes/2024/duan-li-2024-climate-beliefs-mortgage-lending/) | 29 min |
+| Blickle, Perry and Santos (2024) | [Off the map](episodes/2024/blickle-perry-santos-2024-unmapped-flood-risk/) | 24 min |
 
 ### Banking
 
 | Paper | Episode | Length |
 |-------|---------|--------|
 | Duan and Li (2024) | [Hot weather, cold feet](episodes/2024/duan-li-2024-climate-beliefs-mortgage-lending/) | 29 min |
+| Blickle, Perry and Santos (2024) | [Off the map](episodes/2024/blickle-perry-santos-2024-unmapped-flood-risk/) | 24 min |
+
+### Securitization
+
+| Paper | Episode | Length |
+|-------|---------|--------|
+| Blickle, Perry and Santos (2024) | [Off the map](episodes/2024/blickle-perry-santos-2024-unmapped-flood-risk/) | 24 min |
 
 ### Behavioral finance
 
@@ -177,5 +186,6 @@ A paper can appear under more than one topic.
 | 2017 | Liebscher and Mählmann, *Are professional investment managers skilled? Evidence from syndicated loan portfolios* | Management Science | 20 min | [MP3](episodes/2017/liebscher-mahlmann-2017-clo-manager-skill/Liebscher-Mählmann_2017_Are-professional-investment-managers-skilled-Evidence-from-syndicated-loan-portfolios.mp3) | [Script](episodes/2017/liebscher-mahlmann-2017-clo-manager-skill/script.md) | [DOI](https://doi.org/10.1287/mnsc.2015.2412) |
 | 2023 | Kelly, Palhares and Pruitt, *Modeling corporate bond returns* | The Journal of Finance | 25 min | [MP3](episodes/2023/kelly-palhares-pruitt-2023-corporate-bond-returns/Kelly-Palhares-Pruitt_2023_Modeling-corporate-bond-returns.mp3) | [Script](episodes/2023/kelly-palhares-pruitt-2023-corporate-bond-returns/script.md) | [DOI](https://doi.org/10.1111/jofi.13233) |
 | 2024 | Duan and Li, *Climate change concerns and mortgage lending* | Journal of Empirical Finance | 29 min | [MP3](episodes/2024/duan-li-2024-climate-beliefs-mortgage-lending/Duan-Li_2024_Climate-change-concerns-and-mortgage-lending.mp3) | [Script](episodes/2024/duan-li-2024-climate-beliefs-mortgage-lending/script.md) | [DOI](https://doi.org/10.1016/j.jempfin.2023.101445) |
+| 2024 | Blickle, Perry and Santos, *Do mortgage lenders respond to flood risk?* | Federal Reserve Bank of New York Staff Reports | 24 min | [MP3](episodes/2024/blickle-perry-santos-2024-unmapped-flood-risk/Blickle-Perry-Santos_2024_Do-mortgage-lenders-respond-to-flood-risk.mp3) | [Script](episodes/2024/blickle-perry-santos-2024-unmapped-flood-risk/script.md) | [DOI](https://doi.org/10.59576/sr.1101) |
 
 To listen, open an MP3 link and use the download button.
