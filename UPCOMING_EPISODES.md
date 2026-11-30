@@ -110,7 +110,6 @@ have no DOI. The papers belong to their authors and publishers: follow the DOI l
 ### Natural disasters, climate risk and mortgage lending
 
 - Cortés, K. R., & Strahan, P. E. (2017). Tracing out capital flows: How financially integrated banks respond to natural disasters. *Journal of Financial Economics*, *125*(1), 182–199. https://doi.org/10.1016/j.jfineco.2017.04.011
-- Garbarino, N., & Guin, B. (2021). High water, no marks? Biased lending after extreme weather. *Journal of Financial Stability*, *54*, 100874. https://doi.org/10.1016/j.jfs.2021.100874
 
 ## Economics
 
