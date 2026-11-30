@@ -107,10 +107,6 @@ have no DOI. The papers belong to their authors and publishers: follow the DOI l
 - Bolton, P., & Kacperczyk, M. (2021). Do investors care about carbon risk? *Journal of Financial Economics*, *142*(2), 517–549. https://doi.org/10.1016/j.jfineco.2021.05.008
 - Pástor, Ľ., Stambaugh, R. F., & Taylor, L. A. (2021). Sustainable investing in equilibrium. *Journal of Financial Economics*, *142*(2), 550–571. https://doi.org/10.1016/j.jfineco.2020.12.011
 
-### Natural disasters, climate risk and mortgage lending
-
-- Cortés, K. R., & Strahan, P. E. (2017). Tracing out capital flows: How financially integrated banks respond to natural disasters. *Journal of Financial Economics*, *125*(1), 182–199. https://doi.org/10.1016/j.jfineco.2017.04.011
-
 ## Economics
 
 The economics part favors the papers a finance reader meets first: macroeconomics, growth, labor, public
