@@ -111,7 +111,6 @@ have no DOI. The papers belong to their authors and publishers: follow the DOI l
 
 - Cortés, K. R., & Strahan, P. E. (2017). Tracing out capital flows: How financially integrated banks respond to natural disasters. *Journal of Financial Economics*, *125*(1), 182–199. https://doi.org/10.1016/j.jfineco.2017.04.011
 - Garbarino, N., & Guin, B. (2021). High water, no marks? Biased lending after extreme weather. *Journal of Financial Stability*, *54*, 100874. https://doi.org/10.1016/j.jfs.2021.100874
-- Blickle, K. S., Perry, E., & Santos, J. A. C. (2024). Do mortgage lenders respond to flood risk? (Staff Report No. 1101). Federal Reserve Bank of New York. https://doi.org/10.59576/sr.1101
 
 ## Economics
 
