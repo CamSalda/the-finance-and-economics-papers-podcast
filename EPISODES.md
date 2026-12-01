@@ -178,6 +178,18 @@ A paper can appear under more than one topic.
 |-------|---------|--------|
 | Duan and Li (2024) | [Hot weather, cold feet](episodes/2024/duan-li-2024-climate-beliefs-mortgage-lending/) | 29 min |
 
+### Corporate finance and contract theory
+
+| Paper | Episode | Length |
+|-------|---------|--------|
+| Acharya, Parlatore and Sundaresan (2025) | [The toll holiday problem](episodes/2025/acharya-etal-2025-infrastructure-expropriation/) | 27 min |
+
+### Public finance and infrastructure
+
+| Paper | Episode | Length |
+|-------|---------|--------|
+| Acharya, Parlatore and Sundaresan (2025) | [The toll holiday problem](episodes/2025/acharya-etal-2025-infrastructure-expropriation/) | 27 min |
+
 ## All episodes
 
 | Year | Paper | Journal | Length | Listen | Script | Read the paper |
@@ -196,5 +208,6 @@ A paper can appear under more than one topic.
 | 2023 | Kelly, Palhares and Pruitt, *Modeling corporate bond returns* | The Journal of Finance | 25 min | [MP3](episodes/2023/kelly-palhares-pruitt-2023-corporate-bond-returns/Kelly-Palhares-Pruitt_2023_Modeling-corporate-bond-returns.mp3) | [Script](episodes/2023/kelly-palhares-pruitt-2023-corporate-bond-returns/script.md) | [DOI](https://doi.org/10.1111/jofi.13233) |
 | 2024 | Duan and Li, *Climate change concerns and mortgage lending* | Journal of Empirical Finance | 29 min | [MP3](episodes/2024/duan-li-2024-climate-beliefs-mortgage-lending/Duan-Li_2024_Climate-change-concerns-and-mortgage-lending.mp3) | [Script](episodes/2024/duan-li-2024-climate-beliefs-mortgage-lending/script.md) | [DOI](https://doi.org/10.1016/j.jempfin.2023.101445) |
 | 2024 | Blickle, Perry and Santos, *Do mortgage lenders respond to flood risk?* | Federal Reserve Bank of New York Staff Reports | 24 min | [MP3](episodes/2024/blickle-perry-santos-2024-unmapped-flood-risk/Blickle-Perry-Santos_2024_Do-mortgage-lenders-respond-to-flood-risk.mp3) | [Script](episodes/2024/blickle-perry-santos-2024-unmapped-flood-risk/script.md) | [DOI](https://doi.org/10.59576/sr.1101) |
+| 2025 | Acharya, Parlatore and Sundaresan, *Financing infrastructure in the shadow of expropriation* | The Review of Financial Studies | 27 min | [MP3](episodes/2025/acharya-etal-2025-infrastructure-expropriation/Acharya-Parlatore-Sundaresan_2025_Financing-infrastructure-in-the-shadow-of-expropriation.mp3) | [Script](episodes/2025/acharya-etal-2025-infrastructure-expropriation/script.md) | [DOI](https://doi.org/10.1093/rfs/hhaf007) |
 
 To listen, open an MP3 link and use the download button.
