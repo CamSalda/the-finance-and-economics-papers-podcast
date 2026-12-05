@@ -95,6 +95,7 @@ A paper can appear under more than one topic.
 | Hansen and Jagannathan (1991) | [The cup every model must fit](episodes/1991/hansen-jagannathan-1991-volatility-bounds/) | 27 min |
 | Constantinides and Duffie (1996) | [The inequality factor](episodes/1996/constantinides-duffie-1996-heterogeneous-consumers/) | 29 min |
 | Campbell and Cochrane (1999) | [Afraid of falling behind](episodes/1999/campbell-cochrane-1999-habit-formation/) | 27 min |
+| Lettau and Ludvigson (2001) | [Consumers know something](episodes/2001/lettau-ludvigson-2001-cay-return-predictability/) | 27 min |
 | Cochrane (2017) | [One equation to rule them all](episodes/2017/cochrane-2017-macro-finance/) | 27 min |
 | Asness, Moskowitz and Pedersen (2013) | [Everywhere means everywhere](episodes/2013/asness-moskowitz-pedersen-2013-value-momentum-everywhere/) | 23 min |
 
@@ -112,6 +113,15 @@ A paper can appear under more than one topic.
 | Weil (1989) | [Two puzzles for the price of one](episodes/1989/weil-1989-risk-free-rate-puzzle/) | 26 min |
 | Hansen and Jagannathan (1991) | [The cup every model must fit](episodes/1991/hansen-jagannathan-1991-volatility-bounds/) | 27 min |
 | Campbell and Cochrane (1999) | [Afraid of falling behind](episodes/1999/campbell-cochrane-1999-habit-formation/) | 27 min |
+| Lettau and Ludvigson (2001) | [Consumers know something](episodes/2001/lettau-ludvigson-2001-cay-return-predictability/) | 27 min |
+| Cochrane (2017) | [One equation to rule them all](episodes/2017/cochrane-2017-macro-finance/) | 27 min |
+
+### Return predictability
+
+| Paper | Episode | Length |
+|-------|---------|--------|
+| Campbell and Cochrane (1999) | [Afraid of falling behind](episodes/1999/campbell-cochrane-1999-habit-formation/) | 27 min |
+| Lettau and Ludvigson (2001) | [Consumers know something](episodes/2001/lettau-ludvigson-2001-cay-return-predictability/) | 27 min |
 | Cochrane (2017) | [One equation to rule them all](episodes/2017/cochrane-2017-macro-finance/) | 27 min |
 
 ### Corporate bonds and credit
@@ -202,6 +212,7 @@ A paper can appear under more than one topic.
 | 1991 | Hansen and Jagannathan, *Implications of security market data for models of dynamic economies* | Journal of Political Economy | 27 min | [MP3](episodes/1991/hansen-jagannathan-1991-volatility-bounds/Hansen-Jagannathan_1991_Implications-of-security-market-data-for-models-of-dynamic-economies.mp3) | [Script](episodes/1991/hansen-jagannathan-1991-volatility-bounds/script.md) | [DOI](https://doi.org/10.1086/261749) |
 | 1996 | Constantinides and Duffie, *Asset pricing with heterogeneous consumers* | Journal of Political Economy | 29 min | [MP3](episodes/1996/constantinides-duffie-1996-heterogeneous-consumers/Constantinides-Duffie_1996_Asset-pricing-with-heterogeneous-consumers.mp3) | [Script](episodes/1996/constantinides-duffie-1996-heterogeneous-consumers/script.md) | [DOI](https://doi.org/10.1086/262023) |
 | 1999 | Campbell and Cochrane, *By force of habit: A consumption-based explanation of aggregate stock market behavior* | Journal of Political Economy | 27 min | [MP3](episodes/1999/campbell-cochrane-1999-habit-formation/Campbell-Cochrane_1999_By-force-of-habit-A-consumption-based-explanation-of-aggregate-stock-market-behavior.mp3) | [Script](episodes/1999/campbell-cochrane-1999-habit-formation/script.md) | [DOI](https://doi.org/10.1086/250059) |
+| 2001 | Lettau and Ludvigson, *Consumption, aggregate wealth, and expected stock returns* | The Journal of Finance | 27 min | [MP3](episodes/2001/lettau-ludvigson-2001-cay-return-predictability/Lettau-Ludvigson_2001_Consumption-aggregate-wealth-and-expected-stock-returns.mp3) | [Script](episodes/2001/lettau-ludvigson-2001-cay-return-predictability/script.md) | [DOI](https://doi.org/10.1111/0022-1082.00347) |
 | 2011 | Bao, Pan and Wang, *The illiquidity of corporate bonds* | The Journal of Finance | 21 min | [MP3](episodes/2011/bao-pan-wang-2011-illiquidity-corporate-bonds/Bao-Pan-Wang_2011_The-illiquidity-of-corporate-bonds.mp3) | [Script](episodes/2011/bao-pan-wang-2011-illiquidity-corporate-bonds/script.md) | [DOI](https://doi.org/10.1111/j.1540-6261.2011.01655.x) |
 | 2013 | Asness, Moskowitz and Pedersen, *Value and momentum everywhere* | The Journal of Finance | 23 min | [MP3](episodes/2013/asness-moskowitz-pedersen-2013-value-momentum-everywhere/Asness-Moskowitz-Pedersen_2013_Value-and-momentum-everywhere.mp3) | [Script](episodes/2013/asness-moskowitz-pedersen-2013-value-momentum-everywhere/script.md) | [DOI](https://doi.org/10.1111/jofi.12021) |
 | 2017 | Cochrane, *Macro-finance* | Review of Finance | 27 min | [MP3](episodes/2017/cochrane-2017-macro-finance/Cochrane_2017_Macro-finance.mp3) | [Script](episodes/2017/cochrane-2017-macro-finance/script.md) | [DOI](https://doi.org/10.1093/rof/rfx010) |
