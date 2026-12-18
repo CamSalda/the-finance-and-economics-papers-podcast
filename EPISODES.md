@@ -24,8 +24,9 @@ planned episodes; their papers are in [Upcoming episodes](UPCOMING_EPISODES.md).
 
 *Answer 1: change preferences*
 
-4. Epstein and Zin (1989), *upcoming*: separate how much people dislike risk from how willing they are to shift
-   consumption over time, which escapes the risk-free rate puzzle.
+4. [Epstein and Zin (1989)](episodes/1989/epstein-zin-1989-recursive-utility/): separate how much people dislike
+   risk from how willing they are to shift consumption over time, with a pricing kernel that depends on both
+   consumption growth and the market return.
 5. [Campbell and Cochrane (1999)](episodes/1999/campbell-cochrane-1999-habit-formation/): habit formation. People fear
    falling below the living standard they are used to, so they become more risk averse in recessions.
 
@@ -91,6 +92,7 @@ A paper can appear under more than one topic.
 |-------|---------|--------|
 | Mehra and Prescott (1985) | [Six percent too many](episodes/1985/mehra-prescott-1985-equity-premium-puzzle/) | 20 min |
 | Mankiw (1986) | [Who pays for the recession?](episodes/1986/mankiw-1986-equity-premium/) | 22 min |
+| Epstein and Zin (1989) | [Two dials](episodes/1989/epstein-zin-1989-recursive-utility/) | 26 min |
 | Weil (1989) | [Two puzzles for the price of one](episodes/1989/weil-1989-risk-free-rate-puzzle/) | 26 min |
 | Hansen and Jagannathan (1991) | [The cup every model must fit](episodes/1991/hansen-jagannathan-1991-volatility-bounds/) | 27 min |
 | Constantinides and Duffie (1996) | [The inequality factor](episodes/1996/constantinides-duffie-1996-heterogeneous-consumers/) | 29 min |
@@ -110,6 +112,7 @@ A paper can appear under more than one topic.
 
 | Paper | Episode | Length |
 |-------|---------|--------|
+| Epstein and Zin (1989) | [Two dials](episodes/1989/epstein-zin-1989-recursive-utility/) | 26 min |
 | Weil (1989) | [Two puzzles for the price of one](episodes/1989/weil-1989-risk-free-rate-puzzle/) | 26 min |
 | Hansen and Jagannathan (1991) | [The cup every model must fit](episodes/1991/hansen-jagannathan-1991-volatility-bounds/) | 27 min |
 | Campbell and Cochrane (1999) | [Afraid of falling behind](episodes/1999/campbell-cochrane-1999-habit-formation/) | 27 min |
@@ -208,6 +211,7 @@ A paper can appear under more than one topic.
 |------|-------|---------|--------|--------|--------|----------------|
 | 1985 | Mehra and Prescott, *The equity premium: A puzzle* | Journal of Monetary Economics | 20 min | [MP3](episodes/1985/mehra-prescott-1985-equity-premium-puzzle/Mehra-Prescott_1985_The-equity-premium-A-puzzle.mp3) | [Script](episodes/1985/mehra-prescott-1985-equity-premium-puzzle/script.md) | [DOI](https://doi.org/10.1016/0304-3932(85)90061-3) |
 | 1986 | Mankiw, *The equity premium and the concentration of aggregate shocks* | Journal of Financial Economics | 22 min | [MP3](episodes/1986/mankiw-1986-equity-premium/Mankiw_1986_The-equity-premium-and-the-concentration-of-aggregate-shocks.mp3) | [Script](episodes/1986/mankiw-1986-equity-premium/script.md) | [DOI](https://doi.org/10.1016/0304-405X(86)90012-7) |
+| 1989 | Epstein and Zin, *Substitution, risk aversion, and the temporal behavior of consumption and asset returns: A theoretical framework* | Econometrica | 26 min | [MP3](episodes/1989/epstein-zin-1989-recursive-utility/Epstein-Zin_1989_Substitution-risk-aversion-and-the-temporal-behavior-of-consumption-and-asset-returns-A-theoretical-framework.mp3) | [Script](episodes/1989/epstein-zin-1989-recursive-utility/script.md) | [DOI](https://doi.org/10.2307/1913778) |
 | 1989 | Weil, *The equity premium puzzle and the risk-free rate puzzle* | Journal of Monetary Economics | 26 min | [MP3](episodes/1989/weil-1989-risk-free-rate-puzzle/Weil_1989_The-equity-premium-puzzle-and-the-risk-free-rate-puzzle.mp3) | [Script](episodes/1989/weil-1989-risk-free-rate-puzzle/script.md) | [DOI](https://doi.org/10.1016/0304-3932(89)90028-7) |
 | 1991 | Hansen and Jagannathan, *Implications of security market data for models of dynamic economies* | Journal of Political Economy | 27 min | [MP3](episodes/1991/hansen-jagannathan-1991-volatility-bounds/Hansen-Jagannathan_1991_Implications-of-security-market-data-for-models-of-dynamic-economies.mp3) | [Script](episodes/1991/hansen-jagannathan-1991-volatility-bounds/script.md) | [DOI](https://doi.org/10.1086/261749) |
 | 1996 | Constantinides and Duffie, *Asset pricing with heterogeneous consumers* | Journal of Political Economy | 29 min | [MP3](episodes/1996/constantinides-duffie-1996-heterogeneous-consumers/Constantinides-Duffie_1996_Asset-pricing-with-heterogeneous-consumers.mp3) | [Script](episodes/1996/constantinides-duffie-1996-heterogeneous-consumers/script.md) | [DOI](https://doi.org/10.1086/262023) |
