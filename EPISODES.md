@@ -40,8 +40,9 @@ planned episodes; their papers are in [Upcoming episodes](UPCOMING_EPISODES.md).
 
 *Answer 3: find more risk in consumption*
 
-9. Barro (2006), *upcoming*: rare economic disasters, following Rietz (1988). A small chance of a collapse in
-   output is enough to justify a large premium.
+9. [Barro (2006)](episodes/2006/barro-2006-rare-disasters/): rare economic disasters, following Rietz (1988). Sixty
+   collapses of 15 percent or more in a century of data, and a small chance of one is enough to justify a large
+   premium.
 10. Bansal and Yaron (2004), *upcoming*: long-run risk. Small but persistent shifts in expected growth make stocks
     much riskier than they look quarter to quarter.
 
@@ -98,6 +99,7 @@ A paper can appear under more than one topic.
 | Constantinides and Duffie (1996) | [The inequality factor](episodes/1996/constantinides-duffie-1996-heterogeneous-consumers/) | 29 min |
 | Campbell and Cochrane (1999) | [Afraid of falling behind](episodes/1999/campbell-cochrane-1999-habit-formation/) | 27 min |
 | Lettau and Ludvigson (2001) | [Consumers know something](episodes/2001/lettau-ludvigson-2001-cay-return-predictability/) | 27 min |
+| Barro (2006) | [Lightning strikes the tree](episodes/2006/barro-2006-rare-disasters/) | 25 min |
 | Cochrane (2017) | [One equation to rule them all](episodes/2017/cochrane-2017-macro-finance/) | 27 min |
 | Asness, Moskowitz and Pedersen (2013) | [Everywhere means everywhere](episodes/2013/asness-moskowitz-pedersen-2013-value-momentum-everywhere/) | 23 min |
 
@@ -117,6 +119,7 @@ A paper can appear under more than one topic.
 | Hansen and Jagannathan (1991) | [The cup every model must fit](episodes/1991/hansen-jagannathan-1991-volatility-bounds/) | 27 min |
 | Campbell and Cochrane (1999) | [Afraid of falling behind](episodes/1999/campbell-cochrane-1999-habit-formation/) | 27 min |
 | Lettau and Ludvigson (2001) | [Consumers know something](episodes/2001/lettau-ludvigson-2001-cay-return-predictability/) | 27 min |
+| Barro (2006) | [Lightning strikes the tree](episodes/2006/barro-2006-rare-disasters/) | 25 min |
 | Cochrane (2017) | [One equation to rule them all](episodes/2017/cochrane-2017-macro-finance/) | 27 min |
 
 ### Return predictability
@@ -217,6 +220,7 @@ A paper can appear under more than one topic.
 | 1996 | Constantinides and Duffie, *Asset pricing with heterogeneous consumers* | Journal of Political Economy | 29 min | [MP3](episodes/1996/constantinides-duffie-1996-heterogeneous-consumers/Constantinides-Duffie_1996_Asset-pricing-with-heterogeneous-consumers.mp3) | [Script](episodes/1996/constantinides-duffie-1996-heterogeneous-consumers/script.md) | [DOI](https://doi.org/10.1086/262023) |
 | 1999 | Campbell and Cochrane, *By force of habit: A consumption-based explanation of aggregate stock market behavior* | Journal of Political Economy | 27 min | [MP3](episodes/1999/campbell-cochrane-1999-habit-formation/Campbell-Cochrane_1999_By-force-of-habit-A-consumption-based-explanation-of-aggregate-stock-market-behavior.mp3) | [Script](episodes/1999/campbell-cochrane-1999-habit-formation/script.md) | [DOI](https://doi.org/10.1086/250059) |
 | 2001 | Lettau and Ludvigson, *Consumption, aggregate wealth, and expected stock returns* | The Journal of Finance | 27 min | [MP3](episodes/2001/lettau-ludvigson-2001-cay-return-predictability/Lettau-Ludvigson_2001_Consumption-aggregate-wealth-and-expected-stock-returns.mp3) | [Script](episodes/2001/lettau-ludvigson-2001-cay-return-predictability/script.md) | [DOI](https://doi.org/10.1111/0022-1082.00347) |
+| 2006 | Barro, *Rare disasters and asset markets in the twentieth century* | The Quarterly Journal of Economics | 25 min | [MP3](episodes/2006/barro-2006-rare-disasters/Barro_2006_Rare-disasters-and-asset-markets-in-the-twentieth-century.mp3) | [Script](episodes/2006/barro-2006-rare-disasters/script.md) | [DOI](https://doi.org/10.1162/qjec.121.3.823) |
 | 2011 | Bao, Pan and Wang, *The illiquidity of corporate bonds* | The Journal of Finance | 21 min | [MP3](episodes/2011/bao-pan-wang-2011-illiquidity-corporate-bonds/Bao-Pan-Wang_2011_The-illiquidity-of-corporate-bonds.mp3) | [Script](episodes/2011/bao-pan-wang-2011-illiquidity-corporate-bonds/script.md) | [DOI](https://doi.org/10.1111/j.1540-6261.2011.01655.x) |
 | 2013 | Asness, Moskowitz and Pedersen, *Value and momentum everywhere* | The Journal of Finance | 23 min | [MP3](episodes/2013/asness-moskowitz-pedersen-2013-value-momentum-everywhere/Asness-Moskowitz-Pedersen_2013_Value-and-momentum-everywhere.mp3) | [Script](episodes/2013/asness-moskowitz-pedersen-2013-value-momentum-everywhere/script.md) | [DOI](https://doi.org/10.1111/jofi.12021) |
 | 2017 | Cochrane, *Macro-finance* | Review of Finance | 27 min | [MP3](episodes/2017/cochrane-2017-macro-finance/Cochrane_2017_Macro-finance.mp3) | [Script](episodes/2017/cochrane-2017-macro-finance/script.md) | [DOI](https://doi.org/10.1093/rof/rfx010) |
