@@ -33,8 +33,9 @@ planned episodes; their papers are in [Upcoming episodes](UPCOMING_EPISODES.md).
 *Answer 2: look at who bears the risk*
 
 6. [Mankiw (1986)](episodes/1986/mankiw-1986-equity-premium/): who bears a recession matters for asset prices.
-7. Mankiw and Zeldes (1991), *upcoming*: only stockholders price stocks, and their consumption is far riskier than
-   the average household's.
+7. [Mankiw and Zeldes (1991)](episodes/1991/mankiw-zeldes-1991-stockholders/): only stockholders price stocks,
+   and their consumption is far riskier than the average household's. One family in four held stock in 1984, and
+   using their consumption alone cuts the implied risk aversion from 100 to 35.
 8. [Constantinides and Duffie (1996)](episodes/1996/constantinides-duffie-1996-heterogeneous-consumers/): the same
    idea in a full dynamic model, where consumption inequality enters the pricing kernel.
 
@@ -96,6 +97,7 @@ A paper can appear under more than one topic.
 | Epstein and Zin (1989) | [Two dials](episodes/1989/epstein-zin-1989-recursive-utility/) | 26 min |
 | Weil (1989) | [Two puzzles for the price of one](episodes/1989/weil-1989-risk-free-rate-puzzle/) | 26 min |
 | Hansen and Jagannathan (1991) | [The cup every model must fit](episodes/1991/hansen-jagannathan-1991-volatility-bounds/) | 27 min |
+| Mankiw and Zeldes (1991) | [Only one in four](episodes/1991/mankiw-zeldes-1991-stockholders/) | 21 min |
 | Constantinides and Duffie (1996) | [The inequality factor](episodes/1996/constantinides-duffie-1996-heterogeneous-consumers/) | 29 min |
 | Campbell and Cochrane (1999) | [Afraid of falling behind](episodes/1999/campbell-cochrane-1999-habit-formation/) | 27 min |
 | Lettau and Ludvigson (2001) | [Consumers know something](episodes/2001/lettau-ludvigson-2001-cay-return-predictability/) | 27 min |
@@ -108,6 +110,7 @@ A paper can appear under more than one topic.
 | Paper | Episode | Length |
 |-------|---------|--------|
 | Mankiw (1986) | [Who pays for the recession?](episodes/1986/mankiw-1986-equity-premium/) | 22 min |
+| Mankiw and Zeldes (1991) | [Only one in four](episodes/1991/mankiw-zeldes-1991-stockholders/) | 21 min |
 | Constantinides and Duffie (1996) | [The inequality factor](episodes/1996/constantinides-duffie-1996-heterogeneous-consumers/) | 29 min |
 
 ### Macro-finance
@@ -169,6 +172,7 @@ A paper can appear under more than one topic.
 
 | Paper | Episode | Length |
 |-------|---------|--------|
+| Mankiw and Zeldes (1991) | [Only one in four](episodes/1991/mankiw-zeldes-1991-stockholders/) | 21 min |
 | Duan and Li (2024) | [Hot weather, cold feet](episodes/2024/duan-li-2024-climate-beliefs-mortgage-lending/) | 29 min |
 | Blickle, Perry and Santos (2024) | [Off the map](episodes/2024/blickle-perry-santos-2024-unmapped-flood-risk/) | 24 min |
 | Garbarino and Guin (2021) | [The appraiser stayed dry](episodes/2021/garbarino-guin-2021-flood-collateral-lending/) | 23 min |
@@ -217,6 +221,7 @@ A paper can appear under more than one topic.
 | 1989 | Epstein and Zin, *Substitution, risk aversion, and the temporal behavior of consumption and asset returns: A theoretical framework* | Econometrica | 26 min | [MP3](episodes/1989/epstein-zin-1989-recursive-utility/Epstein-Zin_1989_Substitution-risk-aversion-and-the-temporal-behavior-of-consumption-and-asset-returns-A-theoretical-framework.mp3) | [Script](episodes/1989/epstein-zin-1989-recursive-utility/script.md) | [DOI](https://doi.org/10.2307/1913778) |
 | 1989 | Weil, *The equity premium puzzle and the risk-free rate puzzle* | Journal of Monetary Economics | 26 min | [MP3](episodes/1989/weil-1989-risk-free-rate-puzzle/Weil_1989_The-equity-premium-puzzle-and-the-risk-free-rate-puzzle.mp3) | [Script](episodes/1989/weil-1989-risk-free-rate-puzzle/script.md) | [DOI](https://doi.org/10.1016/0304-3932(89)90028-7) |
 | 1991 | Hansen and Jagannathan, *Implications of security market data for models of dynamic economies* | Journal of Political Economy | 27 min | [MP3](episodes/1991/hansen-jagannathan-1991-volatility-bounds/Hansen-Jagannathan_1991_Implications-of-security-market-data-for-models-of-dynamic-economies.mp3) | [Script](episodes/1991/hansen-jagannathan-1991-volatility-bounds/script.md) | [DOI](https://doi.org/10.1086/261749) |
+| 1991 | Mankiw and Zeldes, *The consumption of stockholders and nonstockholders* | Journal of Financial Economics | 21 min | [MP3](episodes/1991/mankiw-zeldes-1991-stockholders/Mankiw-Zeldes_1991_The-consumption-of-stockholders-and-nonstockholders.mp3) | [Script](episodes/1991/mankiw-zeldes-1991-stockholders/script.md) | [DOI](https://doi.org/10.1016/0304-405X(91)90015-C) |
 | 1996 | Constantinides and Duffie, *Asset pricing with heterogeneous consumers* | Journal of Political Economy | 29 min | [MP3](episodes/1996/constantinides-duffie-1996-heterogeneous-consumers/Constantinides-Duffie_1996_Asset-pricing-with-heterogeneous-consumers.mp3) | [Script](episodes/1996/constantinides-duffie-1996-heterogeneous-consumers/script.md) | [DOI](https://doi.org/10.1086/262023) |
 | 1999 | Campbell and Cochrane, *By force of habit: A consumption-based explanation of aggregate stock market behavior* | Journal of Political Economy | 27 min | [MP3](episodes/1999/campbell-cochrane-1999-habit-formation/Campbell-Cochrane_1999_By-force-of-habit-A-consumption-based-explanation-of-aggregate-stock-market-behavior.mp3) | [Script](episodes/1999/campbell-cochrane-1999-habit-formation/script.md) | [DOI](https://doi.org/10.1086/250059) |
 | 2001 | Lettau and Ludvigson, *Consumption, aggregate wealth, and expected stock returns* | The Journal of Finance | 27 min | [MP3](episodes/2001/lettau-ludvigson-2001-cay-return-predictability/Lettau-Ludvigson_2001_Consumption-aggregate-wealth-and-expected-stock-returns.mp3) | [Script](episodes/2001/lettau-ludvigson-2001-cay-return-predictability/script.md) | [DOI](https://doi.org/10.1111/0022-1082.00347) |
