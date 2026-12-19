@@ -46,7 +46,6 @@ have no DOI. The papers belong to their authors and publishers: follow the DOI l
 - Breeden, D. T. (1979). An intertemporal asset pricing model with stochastic consumption and investment opportunities. *Journal of Financial Economics*, *7*(3), 265–296. https://doi.org/10.1016/0304-405x(79)90016-3
 - Hansen, L. P., & Singleton, K. J. (1983). Stochastic consumption, risk aversion, and the temporal behavior of asset returns. *Journal of Political Economy*, *91*(2), 249–265. https://doi.org/10.1086/261141
 - Rietz, T. A. (1988). The equity risk premium: A solution. *Journal of Monetary Economics*, *22*(1), 117–131. https://doi.org/10.1016/0304-3932(88)90172-9
-- Benartzi, S., & Thaler, R. H. (1995). Myopic loss aversion and the equity premium puzzle. *The Quarterly Journal of Economics*, *110*(1), 73–92. https://doi.org/10.2307/2118511
 - Brown, S. J., Goetzmann, W. N., & Ross, S. A. (1995). Survival. *The Journal of Finance*, *50*(3), 853–873. https://doi.org/10.1111/j.1540-6261.1995.tb04039.x
 - Heaton, J., & Lucas, D. J. (1996). Evaluating the effects of incomplete markets on risk sharing and asset pricing. *Journal of Political Economy*, *104*(3), 443–487. https://doi.org/10.1086/262030
 - Kocherlakota, N. R. (1996). The equity premium: It's still a puzzle. *Journal of Economic Literature*, *34*(1), 42–71.
@@ -85,7 +84,6 @@ have no DOI. The papers belong to their authors and publishers: follow the DOI l
 
 - Kahneman, D., & Tversky, A. (1979). Prospect theory: An analysis of decision under risk. *Econometrica*, *47*(2), 263–291. https://doi.org/10.2307/1914185
 - De Bondt, W. F. M., & Thaler, R. (1985). Does the stock market overreact? *The Journal of Finance*, *40*(3), 793–805. https://doi.org/10.2307/2327804
-- Benartzi, S., & Thaler, R. H. (1995). Myopic loss aversion and the equity premium puzzle. *The Quarterly Journal of Economics*, *110*(1), 73–92. https://doi.org/10.2307/2118511
 - Shleifer, A., & Vishny, R. W. (1997). The limits of arbitrage. *The Journal of Finance*, *52*(1), 35–55. https://doi.org/10.1111/j.1540-6261.1997.tb03807.x
 - Barberis, N., Shleifer, A., & Vishny, R. (1998). A model of investor sentiment. *Journal of Financial Economics*, *49*(3), 307–343. https://doi.org/10.1016/s0304-405x(98)00027-0
 

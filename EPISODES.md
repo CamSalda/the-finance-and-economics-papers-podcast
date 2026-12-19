@@ -50,8 +50,9 @@ planned episodes; their papers are in [Upcoming episodes](UPCOMING_EPISODES.md).
 
 *Answer 4: question the investor, or the data*
 
-11. Benartzi and Thaler (1995), *upcoming*: myopic loss aversion. Investors who feel losses more than gains and check
-    their portfolios often demand a large premium.
+11. [Benartzi and Thaler (1995)](episodes/1995/benartzi-thaler-1995-myopic-loss-aversion/): myopic loss aversion.
+    Investors who feel losses more than gains and check their portfolios often demand a large premium. With
+    prospect theory parameters, an evaluation period of about one year makes stocks and bonds equally attractive.
 12. Brown, Goetzmann and Ross (1995), *upcoming*: survival. The US is the market that survived, so its history may
     overstate the premium investors could expect.
 
@@ -99,6 +100,7 @@ A paper can appear under more than one topic.
 | Weil (1989) | [Two puzzles for the price of one](episodes/1989/weil-1989-risk-free-rate-puzzle/) | 26 min |
 | Hansen and Jagannathan (1991) | [The cup every model must fit](episodes/1991/hansen-jagannathan-1991-volatility-bounds/) | 27 min |
 | Mankiw and Zeldes (1991) | [Only one in four](episodes/1991/mankiw-zeldes-1991-stockholders/) | 21 min |
+| Benartzi and Thaler (1995) | [The price of looking](episodes/1995/benartzi-thaler-1995-myopic-loss-aversion/) | 21 min |
 | Constantinides and Duffie (1996) | [The inequality factor](episodes/1996/constantinides-duffie-1996-heterogeneous-consumers/) | 29 min |
 | Campbell and Cochrane (1999) | [Afraid of falling behind](episodes/1999/campbell-cochrane-1999-habit-formation/) | 27 min |
 | Lettau and Ludvigson (2001) | [Consumers know something](episodes/2001/lettau-ludvigson-2001-cay-return-predictability/) | 27 min |
@@ -202,6 +204,7 @@ A paper can appear under more than one topic.
 
 | Paper | Episode | Length |
 |-------|---------|--------|
+| Benartzi and Thaler (1995) | [The price of looking](episodes/1995/benartzi-thaler-1995-myopic-loss-aversion/) | 21 min |
 | Duan and Li (2024) | [Hot weather, cold feet](episodes/2024/duan-li-2024-climate-beliefs-mortgage-lending/) | 29 min |
 
 ### Corporate finance and contract theory
@@ -226,6 +229,7 @@ A paper can appear under more than one topic.
 | 1989 | Weil, *The equity premium puzzle and the risk-free rate puzzle* | Journal of Monetary Economics | 26 min | [MP3](episodes/1989/weil-1989-risk-free-rate-puzzle/Weil_1989_The-equity-premium-puzzle-and-the-risk-free-rate-puzzle.mp3) | [Script](episodes/1989/weil-1989-risk-free-rate-puzzle/script.md) | [DOI](https://doi.org/10.1016/0304-3932(89)90028-7) |
 | 1991 | Hansen and Jagannathan, *Implications of security market data for models of dynamic economies* | Journal of Political Economy | 27 min | [MP3](episodes/1991/hansen-jagannathan-1991-volatility-bounds/Hansen-Jagannathan_1991_Implications-of-security-market-data-for-models-of-dynamic-economies.mp3) | [Script](episodes/1991/hansen-jagannathan-1991-volatility-bounds/script.md) | [DOI](https://doi.org/10.1086/261749) |
 | 1991 | Mankiw and Zeldes, *The consumption of stockholders and nonstockholders* | Journal of Financial Economics | 21 min | [MP3](episodes/1991/mankiw-zeldes-1991-stockholders/Mankiw-Zeldes_1991_The-consumption-of-stockholders-and-nonstockholders.mp3) | [Script](episodes/1991/mankiw-zeldes-1991-stockholders/script.md) | [DOI](https://doi.org/10.1016/0304-405X(91)90015-C) |
+| 1995 | Benartzi and Thaler, *Myopic loss aversion and the equity premium puzzle* | The Quarterly Journal of Economics | 21 min | [MP3](episodes/1995/benartzi-thaler-1995-myopic-loss-aversion/Benartzi-Thaler_1995_Myopic-loss-aversion-and-the-equity-premium-puzzle.mp3) | [Script](episodes/1995/benartzi-thaler-1995-myopic-loss-aversion/script.md) | [DOI](https://doi.org/10.2307/2118511) |
 | 1996 | Constantinides and Duffie, *Asset pricing with heterogeneous consumers* | Journal of Political Economy | 29 min | [MP3](episodes/1996/constantinides-duffie-1996-heterogeneous-consumers/Constantinides-Duffie_1996_Asset-pricing-with-heterogeneous-consumers.mp3) | [Script](episodes/1996/constantinides-duffie-1996-heterogeneous-consumers/script.md) | [DOI](https://doi.org/10.1086/262023) |
 | 1999 | Campbell and Cochrane, *By force of habit: A consumption-based explanation of aggregate stock market behavior* | Journal of Political Economy | 27 min | [MP3](episodes/1999/campbell-cochrane-1999-habit-formation/Campbell-Cochrane_1999_By-force-of-habit-A-consumption-based-explanation-of-aggregate-stock-market-behavior.mp3) | [Script](episodes/1999/campbell-cochrane-1999-habit-formation/script.md) | [DOI](https://doi.org/10.1086/250059) |
 | 2001 | Lettau and Ludvigson, *Consumption, aggregate wealth, and expected stock returns* | The Journal of Finance | 27 min | [MP3](episodes/2001/lettau-ludvigson-2001-cay-return-predictability/Lettau-Ludvigson_2001_Consumption-aggregate-wealth-and-expected-stock-returns.mp3) | [Script](episodes/2001/lettau-ludvigson-2001-cay-return-predictability/script.md) | [DOI](https://doi.org/10.1111/0022-1082.00347) |
