@@ -40,7 +40,7 @@ starts with the puzzle, shows why it is hard, then takes each family of answers 
 
 *Answer 3: find more risk in consumption*
 
-9. [Barro (2006)](episodes/2006/barro-2006-rare-disasters/): rare economic disasters, following Rietz (1988). Sixty
+9. [Barro (2006)](episodes/2006/barro-2006-rare-disasters/): rare economic disasters, following [Rietz (1988)](episodes/1988/rietz-1988-disaster-risk/). Sixty
    collapses of 15 percent or more in a century of data, and a small chance of one is enough to justify a large
    premium.
 10. [Bansal and Yaron (2004)](episodes/2004/bansal-yaron-2004-long-run-risk/): long-run risk. Small but persistent
@@ -56,9 +56,10 @@ starts with the puzzle, shows why it is hard, then takes each family of answers 
     market that survived, so its history may overstate the premium investors could expect. Conditioning on survival
     adds drift and apparent mean reversion to a random walk even when the true premium is zero.
 
-Going further: Rietz (1988), the original disaster model; Heaton and Lucas (1996), on how much incomplete markets
-can explain; Fama and French (2002), on the gap between the realized and the expected premium; and two stocktakes,
-Kocherlakota (1996) and Mehra and Prescott (2003).
+Going further: [Rietz (1988)](episodes/1988/rietz-1988-disaster-risk/), the original disaster model, where one
+rare crash state added to Mehra and Prescott's own economy produces their numbers; Heaton and Lucas (1996), on how
+much incomplete markets can explain; Fama and French (2002), on the gap between the realized and the expected
+premium; and two stocktakes, Kocherlakota (1996) and Mehra and Prescott (2003).
 
 **Corporate bonds**
 
@@ -96,6 +97,7 @@ A paper can appear under more than one topic.
 |-------|---------|--------|
 | Mehra and Prescott (1985) | [Six percent too many](episodes/1985/mehra-prescott-1985-equity-premium-puzzle/) | 20 min |
 | Mankiw (1986) | [Who pays for the recession?](episodes/1986/mankiw-1986-equity-premium/) | 22 min |
+| Rietz (1988) | [The missing state](episodes/1988/rietz-1988-disaster-risk/) | 18 min |
 | Epstein and Zin (1989) | [Two dials](episodes/1989/epstein-zin-1989-recursive-utility/) | 26 min |
 | Weil (1989) | [Two puzzles for the price of one](episodes/1989/weil-1989-risk-free-rate-puzzle/) | 26 min |
 | Hansen and Jagannathan (1991) | [The cup every model must fit](episodes/1991/hansen-jagannathan-1991-volatility-bounds/) | 27 min |
@@ -122,6 +124,7 @@ A paper can appear under more than one topic.
 
 | Paper | Episode | Length |
 |-------|---------|--------|
+| Rietz (1988) | [The missing state](episodes/1988/rietz-1988-disaster-risk/) | 18 min |
 | Epstein and Zin (1989) | [Two dials](episodes/1989/epstein-zin-1989-recursive-utility/) | 26 min |
 | Weil (1989) | [Two puzzles for the price of one](episodes/1989/weil-1989-risk-free-rate-puzzle/) | 26 min |
 | Hansen and Jagannathan (1991) | [The cup every model must fit](episodes/1991/hansen-jagannathan-1991-volatility-bounds/) | 27 min |
@@ -227,6 +230,7 @@ A paper can appear under more than one topic.
 |------|-------|---------|--------|--------|--------|----------------|
 | 1985 | Mehra and Prescott, *The equity premium: A puzzle* | Journal of Monetary Economics | 20 min | [MP3](episodes/1985/mehra-prescott-1985-equity-premium-puzzle/Mehra-Prescott_1985_The-equity-premium-A-puzzle.mp3) | [Script](episodes/1985/mehra-prescott-1985-equity-premium-puzzle/script.md) | [DOI](https://doi.org/10.1016/0304-3932(85)90061-3) |
 | 1986 | Mankiw, *The equity premium and the concentration of aggregate shocks* | Journal of Financial Economics | 22 min | [MP3](episodes/1986/mankiw-1986-equity-premium/Mankiw_1986_The-equity-premium-and-the-concentration-of-aggregate-shocks.mp3) | [Script](episodes/1986/mankiw-1986-equity-premium/script.md) | [DOI](https://doi.org/10.1016/0304-405X(86)90012-7) |
+| 1988 | Rietz, *The equity risk premium: A solution* | Journal of Monetary Economics | 18 min | [MP3](episodes/1988/rietz-1988-disaster-risk/Rietz_1988_The-equity-risk-premium-A-solution.mp3) | [Script](episodes/1988/rietz-1988-disaster-risk/script.md) | [DOI](https://doi.org/10.1016/0304-3932(88)90172-9) |
 | 1989 | Epstein and Zin, *Substitution, risk aversion, and the temporal behavior of consumption and asset returns: A theoretical framework* | Econometrica | 26 min | [MP3](episodes/1989/epstein-zin-1989-recursive-utility/Epstein-Zin_1989_Substitution-risk-aversion-and-the-temporal-behavior-of-consumption-and-asset-returns-A-theoretical-framework.mp3) | [Script](episodes/1989/epstein-zin-1989-recursive-utility/script.md) | [DOI](https://doi.org/10.2307/1913778) |
 | 1989 | Weil, *The equity premium puzzle and the risk-free rate puzzle* | Journal of Monetary Economics | 26 min | [MP3](episodes/1989/weil-1989-risk-free-rate-puzzle/Weil_1989_The-equity-premium-puzzle-and-the-risk-free-rate-puzzle.mp3) | [Script](episodes/1989/weil-1989-risk-free-rate-puzzle/script.md) | [DOI](https://doi.org/10.1016/0304-3932(89)90028-7) |
 | 1991 | Hansen and Jagannathan, *Implications of security market data for models of dynamic economies* | Journal of Political Economy | 27 min | [MP3](episodes/1991/hansen-jagannathan-1991-volatility-bounds/Hansen-Jagannathan_1991_Implications-of-security-market-data-for-models-of-dynamic-economies.mp3) | [Script](episodes/1991/hansen-jagannathan-1991-volatility-bounds/script.md) | [DOI](https://doi.org/10.1086/261749) |
