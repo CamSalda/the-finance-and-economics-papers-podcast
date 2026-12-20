@@ -10,8 +10,7 @@ New to a topic? Start with a path. Each one is a short playlist in the order tha
 **The equity premium puzzle and its answers**
 
 Why have stocks beaten safe debt by about six percent a year, far more than standard theory can explain? The path
-starts with the puzzle, shows why it is hard, then takes each family of answers in turn. Stops marked *upcoming* are
-planned episodes; their papers are in [Upcoming episodes](UPCOMING_EPISODES.md).
+starts with the puzzle, shows why it is hard, then takes each family of answers in turn.
 
 *The puzzle*
 
@@ -53,8 +52,9 @@ planned episodes; their papers are in [Upcoming episodes](UPCOMING_EPISODES.md).
 11. [Benartzi and Thaler (1995)](episodes/1995/benartzi-thaler-1995-myopic-loss-aversion/): myopic loss aversion.
     Investors who feel losses more than gains and check their portfolios often demand a large premium. With
     prospect theory parameters, an evaluation period of about one year makes stocks and bonds equally attractive.
-12. Brown, Goetzmann and Ross (1995), *upcoming*: survival. The US is the market that survived, so its history may
-    overstate the premium investors could expect.
+12. [Brown, Goetzmann and Ross (1995)](episodes/1995/brown-goetzmann-ross-1995-survival/): survival. The US is the
+    market that survived, so its history may overstate the premium investors could expect. Conditioning on survival
+    adds drift and apparent mean reversion to a random walk even when the true premium is zero.
 
 Going further: Rietz (1988), the original disaster model; Heaton and Lucas (1996), on how much incomplete markets
 can explain; Fama and French (2002), on the gap between the realized and the expected premium; and two stocktakes,
@@ -101,6 +101,7 @@ A paper can appear under more than one topic.
 | Hansen and Jagannathan (1991) | [The cup every model must fit](episodes/1991/hansen-jagannathan-1991-volatility-bounds/) | 27 min |
 | Mankiw and Zeldes (1991) | [Only one in four](episodes/1991/mankiw-zeldes-1991-stockholders/) | 21 min |
 | Benartzi and Thaler (1995) | [The price of looking](episodes/1995/benartzi-thaler-1995-myopic-loss-aversion/) | 21 min |
+| Brown, Goetzmann and Ross (1995) | [The market that survived](episodes/1995/brown-goetzmann-ross-1995-survival/) | 20 min |
 | Constantinides and Duffie (1996) | [The inequality factor](episodes/1996/constantinides-duffie-1996-heterogeneous-consumers/) | 29 min |
 | Campbell and Cochrane (1999) | [Afraid of falling behind](episodes/1999/campbell-cochrane-1999-habit-formation/) | 27 min |
 | Lettau and Ludvigson (2001) | [Consumers know something](episodes/2001/lettau-ludvigson-2001-cay-return-predictability/) | 27 min |
@@ -134,6 +135,7 @@ A paper can appear under more than one topic.
 
 | Paper | Episode | Length |
 |-------|---------|--------|
+| Brown, Goetzmann and Ross (1995) | [The market that survived](episodes/1995/brown-goetzmann-ross-1995-survival/) | 20 min |
 | Campbell and Cochrane (1999) | [Afraid of falling behind](episodes/1999/campbell-cochrane-1999-habit-formation/) | 27 min |
 | Lettau and Ludvigson (2001) | [Consumers know something](episodes/2001/lettau-ludvigson-2001-cay-return-predictability/) | 27 min |
 | Bansal and Yaron (2004) | [Small shocks, long shadows](episodes/2004/bansal-yaron-2004-long-run-risk/) | 28 min |
@@ -230,6 +232,7 @@ A paper can appear under more than one topic.
 | 1991 | Hansen and Jagannathan, *Implications of security market data for models of dynamic economies* | Journal of Political Economy | 27 min | [MP3](episodes/1991/hansen-jagannathan-1991-volatility-bounds/Hansen-Jagannathan_1991_Implications-of-security-market-data-for-models-of-dynamic-economies.mp3) | [Script](episodes/1991/hansen-jagannathan-1991-volatility-bounds/script.md) | [DOI](https://doi.org/10.1086/261749) |
 | 1991 | Mankiw and Zeldes, *The consumption of stockholders and nonstockholders* | Journal of Financial Economics | 21 min | [MP3](episodes/1991/mankiw-zeldes-1991-stockholders/Mankiw-Zeldes_1991_The-consumption-of-stockholders-and-nonstockholders.mp3) | [Script](episodes/1991/mankiw-zeldes-1991-stockholders/script.md) | [DOI](https://doi.org/10.1016/0304-405X(91)90015-C) |
 | 1995 | Benartzi and Thaler, *Myopic loss aversion and the equity premium puzzle* | The Quarterly Journal of Economics | 21 min | [MP3](episodes/1995/benartzi-thaler-1995-myopic-loss-aversion/Benartzi-Thaler_1995_Myopic-loss-aversion-and-the-equity-premium-puzzle.mp3) | [Script](episodes/1995/benartzi-thaler-1995-myopic-loss-aversion/script.md) | [DOI](https://doi.org/10.2307/2118511) |
+| 1995 | Brown, Goetzmann and Ross, *Survival* | The Journal of Finance | 20 min | [MP3](episodes/1995/brown-goetzmann-ross-1995-survival/Brown-Goetzmann-Ross_1995_Survival.mp3) | [Script](episodes/1995/brown-goetzmann-ross-1995-survival/script.md) | [DOI](https://doi.org/10.1111/j.1540-6261.1995.tb04039.x) |
 | 1996 | Constantinides and Duffie, *Asset pricing with heterogeneous consumers* | Journal of Political Economy | 29 min | [MP3](episodes/1996/constantinides-duffie-1996-heterogeneous-consumers/Constantinides-Duffie_1996_Asset-pricing-with-heterogeneous-consumers.mp3) | [Script](episodes/1996/constantinides-duffie-1996-heterogeneous-consumers/script.md) | [DOI](https://doi.org/10.1086/262023) |
 | 1999 | Campbell and Cochrane, *By force of habit: A consumption-based explanation of aggregate stock market behavior* | Journal of Political Economy | 27 min | [MP3](episodes/1999/campbell-cochrane-1999-habit-formation/Campbell-Cochrane_1999_By-force-of-habit-A-consumption-based-explanation-of-aggregate-stock-market-behavior.mp3) | [Script](episodes/1999/campbell-cochrane-1999-habit-formation/script.md) | [DOI](https://doi.org/10.1086/250059) |
 | 2001 | Lettau and Ludvigson, *Consumption, aggregate wealth, and expected stock returns* | The Journal of Finance | 27 min | [MP3](episodes/2001/lettau-ludvigson-2001-cay-return-predictability/Lettau-Ludvigson_2001_Consumption-aggregate-wealth-and-expected-stock-returns.mp3) | [Script](episodes/2001/lettau-ludvigson-2001-cay-return-predictability/script.md) | [DOI](https://doi.org/10.1111/0022-1082.00347) |
