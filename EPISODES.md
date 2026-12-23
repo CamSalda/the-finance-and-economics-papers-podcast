@@ -221,6 +221,12 @@ A paper can appear under more than one topic.
 |-------|---------|--------|
 | Acharya, Parlatore and Sundaresan (2025) | [The toll holiday problem](episodes/2025/acharya-etal-2025-infrastructure-expropriation/) | 27 min |
 
+### Sustainable finance and ESG regulation
+
+| Paper | Episode | Length |
+|-------|---------|--------|
+| Guerrero Barrantes (2026) | [A shield made of paper?](episodes/2026/guerrero-barrantes-2026-eu-esg-costa-rica/) | 19 min |
+
 ## All episodes
 
 | Year | Paper | Journal | Length | Listen | Script | Read the paper |
@@ -248,5 +254,6 @@ A paper can appear under more than one topic.
 | 2024 | Duan and Li, *Climate change concerns and mortgage lending* | Journal of Empirical Finance | 29 min | [MP3](episodes/2024/duan-li-2024-climate-beliefs-mortgage-lending/Duan-Li_2024_Climate-change-concerns-and-mortgage-lending.mp3) | [Script](episodes/2024/duan-li-2024-climate-beliefs-mortgage-lending/script.md) | [DOI](https://doi.org/10.1016/j.jempfin.2023.101445) |
 | 2024 | Blickle, Perry and Santos, *Do mortgage lenders respond to flood risk?* | Federal Reserve Bank of New York Staff Reports | 24 min | [MP3](episodes/2024/blickle-perry-santos-2024-unmapped-flood-risk/Blickle-Perry-Santos_2024_Do-mortgage-lenders-respond-to-flood-risk.mp3) | [Script](episodes/2024/blickle-perry-santos-2024-unmapped-flood-risk/script.md) | [DOI](https://doi.org/10.59576/sr.1101) |
 | 2025 | Acharya, Parlatore and Sundaresan, *Financing infrastructure in the shadow of expropriation* | The Review of Financial Studies | 27 min | [MP3](episodes/2025/acharya-etal-2025-infrastructure-expropriation/Acharya-Parlatore-Sundaresan_2025_Financing-infrastructure-in-the-shadow-of-expropriation.mp3) | [Script](episodes/2025/acharya-etal-2025-infrastructure-expropriation/script.md) | [DOI](https://doi.org/10.1093/rfs/hhaf007) |
+| 2026 | Guerrero Barrantes, *Sustainable finance and access to EU markets and capital: the extraterritorial reach of the EU ESG framework after the 2026 Omnibus. The case of Costa Rica* | Mémoire de recherche, ESCP Business School | 19 min | [MP3](episodes/2026/guerrero-barrantes-2026-eu-esg-costa-rica/Guerrero-Barrantes_2026_EU-ESG-framework-Costa-Rica.mp3) | [Script](episodes/2026/guerrero-barrantes-2026-eu-esg-costa-rica/script.md) | Available from the author |
 
 To listen, open an MP3 link and use the download button.
